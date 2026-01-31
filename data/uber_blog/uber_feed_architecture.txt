@@ -1,0 +1,23 @@
+Title: Uber Feed Architecture
+
+Uber feed system displays personalized content such as promotions, trip history, and updates.
+
+Feed Data Sources:
+- User activity
+- Marketing campaigns
+- System notifications
+
+Architecture:
+- Feed service aggregates data
+- Ranking service orders feed items
+- Caching layer improves performance
+
+Key Features:
+- Personalization
+- Real-time updates
+- Scalable rendering
+
+Challenges:
+- Data freshness
+- Ranking relevance
+- Feed consistency across devices

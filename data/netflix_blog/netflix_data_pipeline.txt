@@ -1,0 +1,26 @@
+Title: Netflix Data Pipeline Architecture
+
+Netflix operates large-scale data pipelines to process user interaction data for analytics and machine learning.
+
+Data Sources:
+- User viewing events
+- Search queries
+- Playback metrics
+
+Pipeline Flow:
+1. Events are collected via client devices
+2. Data is streamed using Kafka
+3. Data is processed using stream and batch jobs
+4. Processed data is stored in data warehouses
+5. Models and dashboards consume the data
+
+Technologies:
+- Apache Kafka
+- Apache Spark
+- AWS S3
+- Presto
+
+Goals:
+- Real-time analytics
+- Reliable data ingestion
+- Scalability and fault tolerance

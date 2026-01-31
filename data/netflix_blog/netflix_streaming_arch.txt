@@ -1,0 +1,25 @@
+Title: Netflix Streaming Architecture
+
+Netflix streaming architecture is designed to deliver video content reliably to millions of users globally.
+
+Components:
+- Content ingestion pipeline
+- Video encoding and compression
+- CDN distribution using Open Connect
+- Client playback systems
+
+Streaming Flow:
+1. Content is uploaded and encoded
+2. Encoded files are stored in distributed storage
+3. Content is cached at edge servers
+4. Users stream content from nearest CDN
+
+Key Requirements:
+- High availability
+- Low buffering
+- Adaptive bitrate streaming
+
+Technologies:
+- Open Connect CDN
+- Adaptive streaming protocols
+- Cloud-based control plane

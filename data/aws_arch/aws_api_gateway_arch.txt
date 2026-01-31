@@ -1,0 +1,30 @@
+Title: AWS API Gateway Architecture
+
+AWS API Gateway is a fully managed service that enables developers to create, publish, secure, and monitor APIs at scale.
+
+Core Responsibilities:
+- Request routing
+- Authentication and authorization
+- Rate limiting and throttling
+- Request and response transformation
+
+Architecture Flow:
+1. Client sends request to API Gateway
+2. API Gateway validates request using IAM, Cognito, or Lambda Authorizer
+3. Request is routed to backend service (Lambda, EC2, ECS, or HTTP endpoint)
+4. Response is transformed and returned to client
+
+Key Features:
+- REST and HTTP APIs
+- Built-in caching
+- API versioning and stages
+- CloudWatch logging and metrics
+
+Benefits:
+- Centralized API management
+- Automatic scaling
+- Reduced backend load
+
+Limitations:
+- Payload size limits
+- Cold start latency for Lambda integrations

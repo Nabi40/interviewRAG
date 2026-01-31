@@ -1,0 +1,33 @@
+Title: AWS S3 System Design
+
+Amazon S3 is an object storage service designed for durability, scalability, and availability.
+
+Core Concepts:
+- Buckets for storage organization
+- Objects stored with unique keys
+- Metadata and access control per object
+
+Design Principles:
+- Flat namespace
+- Strong read-after-write consistency
+- Automatic data replication
+
+Storage Classes:
+- Standard
+- Intelligent-Tiering
+- Glacier and Glacier Deep Archive
+
+Security:
+- IAM policies
+- Bucket policies
+- Server-side encryption
+- Access logs
+
+Use Cases:
+- Data lakes
+- Static website hosting
+- Backup and archival
+
+Challenges:
+- Cost management
+- Access pattern optimization

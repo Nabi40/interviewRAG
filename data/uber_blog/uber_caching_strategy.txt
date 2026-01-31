@@ -1,0 +1,27 @@
+Title: Uber Caching Strategy
+
+Uber uses caching to reduce latency and handle massive read traffic.
+
+Cache Use Cases:
+- Driver location lookup
+- Pricing data
+- User session data
+
+Caching Layers:
+- Client-side cache
+- Edge cache
+- In-memory cache (Redis)
+
+Strategies:
+- Time-based expiration
+- Write-through caching
+- Cache warming for hot data
+
+Challenges:
+- Cache consistency
+- Eviction policies
+- Real-time updates
+
+Benefits:
+- Reduced database load
+- Faster response times

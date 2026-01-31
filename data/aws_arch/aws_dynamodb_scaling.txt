@@ -1,0 +1,27 @@
+Title: DynamoDB Scaling and Performance
+
+Amazon DynamoDB is a fully managed NoSQL key-value and document database designed for high scalability and low latency.
+
+Scaling Models:
+- Provisioned Capacity: Predefined read/write capacity units
+- On-Demand Capacity: Automatic scaling based on traffic
+
+Partitioning:
+- Data is distributed across partitions using partition keys
+- Hot partitions occur when traffic is uneven
+
+Scaling Techniques:
+- Use high-cardinality partition keys
+- Apply adaptive capacity
+- Enable auto scaling
+- Use global secondary indexes (GSI)
+
+Performance Optimization:
+- Batch operations
+- Use DAX for caching
+- Minimize large item sizes
+
+Challenges:
+- Hot key issues
+- GSI write amplification
+- Cost optimization at scale

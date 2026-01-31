@@ -1,0 +1,30 @@
+Title: Netflix Recommendation System
+
+Netflix recommendation system personalizes content suggestions for each user using machine learning models.
+
+Inputs:
+- Watch history
+- Ratings
+- Search behavior
+- Device and time context
+
+Model Types:
+- Collaborative filtering
+- Content-based models
+- Deep neural networks
+
+Serving Flow:
+1. User opens application
+2. Contextual data is collected
+3. Recommendation service scores content
+4. Ranked list is returned to client
+
+Optimization Goals:
+- Personalization accuracy
+- Low latency inference
+- Diversity of recommendations
+
+Challenges:
+- Cold start users
+- Real-time model updates
+- Bias control

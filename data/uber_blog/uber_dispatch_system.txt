@@ -1,0 +1,26 @@
+Title: Uber Dispatch System Architecture
+
+Uber dispatch system matches riders with drivers in real time.
+
+Workflow:
+1. Rider submits ride request
+2. Nearby drivers are queried
+3. ETA and pricing are calculated
+4. Best driver is selected
+5. Notifications are sent
+
+Key Components:
+- Geospatial indexing service
+- Matching engine
+- Pricing service
+- Notification system
+
+Design Constraints:
+- Sub-second latency
+- High throughput
+- Fault tolerance
+
+Technologies:
+- Kafka
+- Redis
+- Microservices
