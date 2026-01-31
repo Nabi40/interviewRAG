@@ -45,5 +45,16 @@ Answer format:
 5) Trade-offs
 """
     gen = get_generator()
-    out = gen(prompt, max_new_tokens=400, do_sample=True, temperature=0.6, top_p=0.9)
-    return out[0]["generated_text"]
+    out = gen(
+    prompt,
+    max_new_tokens=350,
+    do_sample=True,
+    temperature=0.5,
+    top_p=0.9,
+    repetition_penalty=1.15,
+    no_repeat_ngram_size=3,
+    return_full_text=False,   # ✅ this removes the prompt from output
+    )
+    
+    return out[0]["generated_text"].strip()
+
